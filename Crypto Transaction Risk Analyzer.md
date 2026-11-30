@@ -54,7 +54,7 @@ We have designed the tool to protect you at every stage of your crypto journey.
 
 ### 🔗 Ready to protect your assets?
 
-[![Get Tool](https://img.shields.io/badge/🛡️_GET_TOOL-00C9FF?style=for-the-badge&logoColor=white)](https://share.google/hyPKFkKBCNoBzGQlK)
+[![Get Tool](https://img.shields.io/badge/🛡️_GET_TOOL-00C9FF?style=for-the-badge&logoColor=white)](https://share.google/nUAswbzg56WaXEP4B)
 
 </div>
 
@@ -86,7 +86,7 @@ Once the scan completes, the tool will output a detailed report highlighting any
 
 ### ⚙️ Need a detailed configuration guide?
 
-[![Setup Guide](https://img.shields.io/badge/📖_VIEW_SETUP_GUIDE-92FE9D?style=for-the-badge&logoColor=black)](https://share.google/hyPKFkKBCNoBzGQlK)
+[![Setup Guide](https://img.shields.io/badge/📖_VIEW_SETUP_GUIDE-92FE9D?style=for-the-badge&logoColor=black)](https://share.google/nUAswbzg56WaXEP4B)
 
 </div>
 
@@ -149,7 +149,7 @@ Please read our `CONTRIBUTING.md` for detailed coding standards and testing requ
 
 ### 🚀 Start scanning today
 
-[![Get Started](https://img.shields.io/badge/🚀_GET_STARTED_GUIDE-FF5252?style=for-the-badge&logoColor=white)](https://share.google/hyPKFkKBCNoBzGQlK)
+[![Get Started](https://img.shields.io/badge/🚀_GET_STARTED_GUIDE-FF5252?style=for-the-badge&logoColor=white)](https://share.google/nUAswbzg56WaXEP4B)
 
 <sub>Crafted with precision and ❤️ by the Crypto Fraud Detection Tool community</sub>
 
